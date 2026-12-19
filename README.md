@@ -1,6 +1,6 @@
 # Hi, I'm Baltazar Verastegui 👋
 
-**Junior QA Automation Engineer** · Monterrey, Mexico · open to remote roles
+**Junior QA Automation Engineer** · Monterrey, Mexico · open to remote roles  
 Python · Selenium · pytest · API testing (Postman) · Jira · English C2 / Spanish native
 
 I build automated UI and API tests and write clear bug reports. Below are the projects that show how I work.
